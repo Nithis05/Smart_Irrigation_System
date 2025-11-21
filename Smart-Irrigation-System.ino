@@ -24,8 +24,8 @@ LiquidCrystal_I2C lcd(0x3F, 16, 2);
 
 
 char auth[] = "T9AAdDuLcGJs96iFej2KOHgsypDOA7xY";  //Enter your Blynk Auth token
-char ssid[] = "prem kumar";  //Enter your WIFI SSID
-char pass[] = "nithisagaraga";  //Enter your WIFI Password
+char ssid[] = "";  //Enter your WIFI SSID
+char pass[] = "";  //Enter your WIFI Password
 
 DHT dht(D4, DHT11);//(DHT sensor pin,sensor type)  D4 DHT11 Temperature Sensor
 BlynkTimer timer;
